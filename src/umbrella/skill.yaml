@@ -1,0 +1,5 @@
+name: pstack-poteto-mode
+title: Pstack Poteto Mode
+description: Run a coding task through poteto's pstack playbooks with verbatim todo steps and evidence-based verification, for development work only.
+category: Work and knowledge
+include_in_prompt: false
