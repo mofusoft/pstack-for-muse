@@ -1,0 +1,12 @@
+# Scratch upstream checkouts (never vendored into this repo)
+upstream-checkout/
+scratch/
+.cache/
+
+# Python
+__pycache__/
+*.pyc
+
+# OS / editor
+.DS_Store
+*.swp
